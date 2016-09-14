@@ -1,5 +1,5 @@
-
-```public class Solution {
+```java
+public class Solution {
     private HashMap<UndirectedGraphNode, UndirectedGraphNode> hm = new HashMap<>();
     public UndirectedGraphNode cloneGraph(UndirectedGraphNode node) {
         if(node == null){
