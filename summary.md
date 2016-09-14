@@ -1,0 +1,13 @@
+1. **Bit manipulation**      
+   Basically the idea is examining the bits of each number   
+   * Majority Number
+   * Single Number II and Single Number III
+2. **HashMap + two pointers**   
+   To process substring problems. Use HashMap to store characters information and use two pointers to update the HashMap.
+   * Longest Substring with at most two distinct characters
+   * Longest substring without repeating characters;
+   * Minimum window substring
+3. **Stack**
+   * Largest Rectangle in histogram   
+   * Largest valid parentheses   
+     Store index in stack
