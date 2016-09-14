@@ -1,3 +1,5 @@
+1. Pay attention to the place where you update the hash map
+
 ```java
 public class Solution {
     private HashMap<UndirectedGraphNode, UndirectedGraphNode> hm = new HashMap<>();
