@@ -11,3 +11,7 @@
    * Largest Rectangle in histogram   
    * Largest valid parentheses   
      Store index in stack
+4. **compute module**   
+   Basically use (n-1)%base to deal with edge cases
+   * Excel Sheet Column Title
+   * permutation sequence, given a number n, return the nth permutation sequence
