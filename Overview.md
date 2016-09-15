@@ -22,7 +22,7 @@
      ```       
      Basically divide the input into two by an operator and then fed the substrings to the same function 
 6. **Memorized Dynamic Programming**   
-   Basically take advantage of the results computed before.
+   Basically take advantage of the results computed before. (what kind of DP is not suitable for memorized DP)   
    * Guess Number Higher or Lower II    
    * IntegerBreak
 7. **Combination sum like algorithm**    
