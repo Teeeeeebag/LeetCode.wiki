@@ -16,4 +16,4 @@
    * Excel Sheet Column Title
    * permutation sequence, given a number n, return the nth permutation sequence
 5. **Divide and Conquer**    
-   *Different Ways to Add Parentheses (this one is good)
+   * Different Ways to Add Parentheses (this one is good)
