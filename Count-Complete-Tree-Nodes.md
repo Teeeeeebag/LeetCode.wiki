@@ -1,15 +1,6 @@
-1. When talking about complete trees, this is the method that should try
-
+1. When talking about complete trees, this is the method that should try    
+   Basically find the depth of left and right subtree
 ```java
-/**
- * Definition for a binary tree node.
- * public class TreeNode {
- *     int val;
- *     TreeNode left;
- *     TreeNode right;
- *     TreeNode(int x) { val = x; }
- * }
- */
 public class Solution {
     //private 
     public int countNodes(TreeNode root) {
