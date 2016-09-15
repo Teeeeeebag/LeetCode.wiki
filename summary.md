@@ -18,6 +18,6 @@
 5. **Divide and Conquer**    
    * Different Ways to Add Parentheses (this one is good)      
      ```
-     a+c*c+d*e --> (a) + (c*c+d*e) or (a+c) * (c+d*e)
+     a+c*c+d*e --> (a) + (c*c+d*e) or (a+c) * (c+d*e)...
      ```       
      Basically divide the input into two by an operator and then fed the substrings to the same function 
