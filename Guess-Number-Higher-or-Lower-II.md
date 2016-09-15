@@ -11,6 +11,7 @@ public class Solution {
         }
         int res = Integer.MAX_VALUE; 
         for (int i=start; i<=end; ++i){
+            //Attention: choose min among those values
             res = Math.min(i + Math.max(getMoneyAmount(start, i-1), getMoneyAmount(i+1, end)), res);
         }   
         dp[start][end] = res;
