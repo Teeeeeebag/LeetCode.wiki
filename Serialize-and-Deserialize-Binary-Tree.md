@@ -1,15 +1,6 @@
 1. Use LinkedList<String> as a global buffer
 
 ```java
-/**
- * Definition for a binary tree node.
- * public class TreeNode {
- *     int val;
- *     TreeNode left;
- *     TreeNode right;
- *     TreeNode(int x) { val = x; }
- * }
- */
 public class Codec {
 
     // Encodes a tree to a single string.
@@ -45,8 +36,4 @@ public class Codec {
         return deserialize(strs);
     }
 }
-
-// Your Codec object will be instantiated and called as such:
-// Codec codec = new Codec();
-// codec.deserialize(codec.serialize(root));
 ```
