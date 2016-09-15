@@ -1,5 +1,5 @@
 1. Use LinkedList<String> as a global buffer
-
+   Initially, I was thinking what data structure can be used as a global buffer... even think about global str...
 ```java
 public class Codec {
 
