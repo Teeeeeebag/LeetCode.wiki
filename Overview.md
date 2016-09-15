@@ -24,3 +24,5 @@
 6. **Memorized Dynamic Programming**   
    Basically take advantage of the results computed before.
    * Guess Number Higher or Lower II
+7. **Combination sum like algorithm**    
+   * Subset
