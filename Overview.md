@@ -37,6 +37,6 @@
     * Create Maximum Number     
       The most difficult part is how to merge two subarrays to create the maximum number (I made mistakes at this step every time)    
 11. **Stack + HashMap**     
-    The idea is create a hash map storing all the characters and then use a stack to get a max or min order    
+    The idea is create a hash map storing all the characters and then use a stack to get a max or min order. I feel like that Stack is extremely good for ordering things        
     * Remove Duplicate Letters    
     * Create Maximum Number
