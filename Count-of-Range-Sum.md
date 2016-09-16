@@ -27,7 +27,8 @@ public class Solution {
             while (k <=e && sums[k] < sums[i]){
                 tmp[p++] = sums[k++];
             }   
-            cnt += t-j; // t-j is the key here, you don't have to reset t and j to mid+1 after the loop. This is the key of this algorithm. If you reset t and j to mid+1, time complexity would be n^2logn   
+            cnt += t-j; // t-j is the key here, you don't have to reset t and j to mid+1 after the loop. 
+                        // This is the key of this algorithm. If you reset t and j to mid+1, time complexity would be n^2logn   
             tmp[p++] = sums[i];
         }   
         System.arraycopy(tmp, 0, sums, s, k-s); // exactly k-s elements to copy, k may be less than e!!!
