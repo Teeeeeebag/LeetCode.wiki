@@ -1,4 +1,4 @@
-1. ```if (grid[i][j] == '1' && id[p] == -1```    
+1. ```if (grid[i][j] == '1' && id[p] == -1)```    
    This is not true, because even id[p] != -1 there is still opportunity to union!     
 2. Pay attention to the place where we update id[p] with p     
 3. Time complexity is O(n^3) because find() takes n    
