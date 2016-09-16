@@ -35,4 +35,4 @@
      This is very tricky. you have to deal with the counting very carefully to make the overall running time nlogn
 10. **List all possible solution**    
     * Create Maximum Number     
-      The most difficult part is how to merge two subarrays to create the maximum number (I made mistake at this step every time)   
+      The most difficult part is how to merge two subarrays to create the maximum number (I made mistakes at this step every time)   
