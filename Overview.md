@@ -31,5 +31,5 @@
    * Longest increasing path in a matrix     
      This is pretty good. One thing that worth thinking is in what situation we can use memorized DFS. 
 9. **MergeSort plus counting**
-   * count of range sum
+   * count of range sum     
      This is very tricky. you have to deal with the counting very carefully to make the overall running time nlogn
