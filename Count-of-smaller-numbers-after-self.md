@@ -1,5 +1,5 @@
 1. mistake made: ```if (p2 > e || (p1<=mid && tpls[p1].val  <= tpls[p2].val))```  I was using 
-```if (p2 > e || (p1<=mid && tpls[p1].val  < tpls[p2].val))```. This '=' matters here!!
+```if (p2 > e || (p1<=mid && tpls[p1].val  < tpls[p2].val))```. This '=' matters here. Otherwise it would be wrong for this simple case ```[-1, -1]```.
 ```java
 class Tuple{
     public int val, pos, cnt;
