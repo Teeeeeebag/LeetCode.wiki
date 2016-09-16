@@ -1,0 +1,55 @@
+1. the Key is cnt+= t-j   
+
+```java
+public class Solution {
+    private int cnt = 0;
+    private void mergeSort(long[] sums, int s, int e, long lower, long upper){
+        //System.out.println(s + " s e " + e);
+        if (s >= e){ 
+            return;
+        }   
+        int mid = s + (e-s)/2;
+        mergeSort(sums, s, mid, lower, upper);
+        mergeSort(sums, mid+1, e, lower, upper);
+        long[] tmp = new long[e-s+1];
+        //merge
+        int k = mid+1, p = 0, j = mid + 1, t = mid + 1;
+        for (int i=s; i<=mid; ++i){
+            //int j = mid+1;
+            //System.out.println(i + " j " + j + " e " + e + " " + sums[e]);
+            while (j<=e && sums[j] - sums[i] < lower){
+                ++j;
+            }   
+            while(t<=e && sums[t] - sums[i] <= upper){
+                //System.out.println(sums[j] + " " + sums[i]);
+                ++t;
+            }   
+            while (k <=e && sums[k] < sums[i]){
+                tmp[p++] = sums[k++];
+            }   
+            cnt += t-j;
+            tmp[p++] = sums[i];
+        }   
+        System.arraycopy(tmp, 0, sums, s, k-s);
+    }   
+    public int countRangeSum(int[] nums, int lower, int upper) {
+        if (nums.length == 0){ 
+            return 0;
+        }   
+        long[] sums = new long[nums.length];
+        for (int i=0; i<nums.length; ++i){
+            if (i == 0){ 
+                sums[i] = nums[i];
+            } else {
+                sums[i] = sums[i-1] + nums[i];
+            }   
+            if (sums[i] >= lower && sums[i] <= upper){
+                ++cnt;
+            }
+        }   
+        //System.out.println(Arrays.toString(sums) + " " + cnt);
+        mergeSort(sums, 0, sums.length-1, (long) lower, (long) upper);
+        return cnt;
+    }   
+}
+```
