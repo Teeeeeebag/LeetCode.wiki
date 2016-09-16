@@ -32,7 +32,7 @@
      This is pretty good. One thing that worth thinking is in what situation we can use memorized DFS. 
 9. **MergeSort plus counting**
    * count of range sum     
-     This is very tricky. you have to deal with the counting very carefully to make the overall running time nlogn
+     Another way to merge two subarrays. Instead of using two pointers, you can iterate through one of them. Another important thing is how to calculate the number of subarrays whose sum is in ```[lower, upper]```. You don't have to start from the very beginning to count for each i in the first array.      
     * Count of smaller numbers after self     
       pay attention to the case where nums[p1] == nums[p2], which one goes to the result array first   
 10. **List all possible solution**    
