@@ -15,8 +15,8 @@ public class Solution {
         //merge
         int k = mid+1, p = 0, j = mid + 1, t = mid + 1;
         for (int i=s; i<=mid; ++i){
-            //int j = mid+1;
-            //System.out.println(i + " j " + j + " e " + e + " " + sums[e]);
+            //The key here is that you don't have to start from mid+1 for each i in [s, mid]
+            //sums[j] - sums[i] when sums[i] increase, you just need to try pushing j further    
             while (j<=e && sums[j] - sums[i] < lower){
                 ++j;
             }   
