@@ -27,7 +27,7 @@ public class Solution {
             while (k <=e && sums[k] < sums[i]){
                 tmp[p++] = sums[k++];
             }   
-            cnt += t-j; // t-j is the key here, you don't have to reset t and j to mid+1 after the loop. 
+            cnt += t-j; // t-j is the key here, you don't have to reset t and j to mid+1 for each iteration.
                         // This is the key of this algorithm. If you reset t and j to mid+1, time complexity would be n^2logn   
             tmp[p++] = sums[i];
         }   
