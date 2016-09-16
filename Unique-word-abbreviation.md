@@ -1,6 +1,7 @@
 1. mistake make: I didn't quite get when we should return true.     
    * when the abbreviation is not in dict      
-   * when the abbreviation is in dict the word should be the same as that in dict and there is no other words that have the same abbr     
+   * when the abbreviation is in dict the word should be the same as that in dict and there is no other words that have the same abbr      
+   * and when word.length() <=2, always return true, because there is no abbr form of those words and everybody is unique    
 ```java
 public class ValidWordAbbr {
     private HashMap<String, HashSet<String>> hm;
