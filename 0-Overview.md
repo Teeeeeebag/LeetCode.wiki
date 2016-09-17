@@ -7,6 +7,7 @@
    * Longest Substring with at most two distinct characters
    * Longest substring without repeating characters;
    * Minimum window substring
+   * Longest Substring with At Most K Distinct Characters    
 3. **Stack**
    * Largest Rectangle in histogram   
    * Largest valid parentheses   
