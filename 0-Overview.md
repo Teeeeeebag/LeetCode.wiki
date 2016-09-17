@@ -10,6 +10,7 @@
 3. **Stack**
    * Largest Rectangle in histogram   
    * Largest valid parentheses   
+   * Trapping rain water    
      Store index in stack
 4. **compute modulo**   
    Basically use (n-1)%base to deal with edge cases   
@@ -41,4 +42,6 @@
 11. **Stack + HashMap**     
     The idea is create a hash map storing all the characters and then use a stack to get a max or min order. I feel like that Stack is extremely good for ordering things        
     * Remove Duplicate Letters    
-    * Create Maximum Number
+    * Create Maximum Number    
+12. **plain two pointers**    
+    * Trapping rain water **nice idea**    
