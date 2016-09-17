@@ -49,3 +49,6 @@
 13. **Heap**
     * Merge k sorted list    
     * Find Median from Data Stream   
+14. **Binary Search**   
+    Binary search comes in different ways. The following examples should give you an good idea about the binary search problem patterns.    
+    ** Find peak element   
