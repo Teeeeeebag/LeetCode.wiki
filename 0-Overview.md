@@ -46,3 +46,6 @@
     * Create Maximum Number    
 12. **plain two pointers**    
     * Trapping rain water **nice idea**    
+13. **Heap**
+    * Merge k sorted list    
+    * Find Median from Data Stream   
