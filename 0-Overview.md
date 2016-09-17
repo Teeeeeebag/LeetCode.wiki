@@ -52,3 +52,6 @@
 14. **Binary Search**   
     Binary search comes in different ways. The following examples should give you an good idea about the binary search problem patterns.    
     ** Find peak element   
+15. **BFS**
+    * Walls and Gates    
+      This problem is nice. It has multiple initial values which is the box that with value 0. Then start from all the boxes that has value 0 (gates) then do BFS. Multiple point BFS.   
