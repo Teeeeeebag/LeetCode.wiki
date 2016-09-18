@@ -58,3 +58,9 @@
 16. **Binary search tree**   
     Use a count in each node. You can walk the tree and count the number of elements smaller or greater than the current value. The nice about this technique is that you can preserve the order of the elements you insert into the BST.    
     * Count of smaller number    
+17. **Divide Triple into Pairs**   
+    The idea is divide triple into two paris and put all the pairs in one container. Sort all the pairs properly and iterate through the container in order and provide you the info you want.    
+    * The skyline problem    
+    * Range Addition    
+    * Course Schedule    
+    * Number of flights in sky    
