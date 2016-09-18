@@ -1,15 +1,6 @@
 1. without global variable    
 2. return cnt not 0 when root == null    
 ```java
-/**
- * Definition for a binary tree node.
- * public class TreeNode {
- *     int val;
- *     TreeNode left;
- *     TreeNode right;
- *     TreeNode(int x) { val = x; }
- * }
- */
 public class Solution {
     private int dfs(TreeNode n, int cnt, int parentVal){
         if(n == null){
