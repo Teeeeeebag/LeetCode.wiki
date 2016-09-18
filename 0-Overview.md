@@ -67,3 +67,7 @@
     * Number of flights in sky    
 18. **Use String as a pattern**   
     * Group Shifted Strings   
+19. **DFS**    
+    DFS comes in different forms.   
+    * Smallest Rectangle Enclosing Black Pixels    
+      This DFS is pretty interesting. You don't have to find all possible routes. you just need to cover every back pixel. So you don't have to set visited[x][y] to false when you exit the DFS method.    
