@@ -65,3 +65,5 @@
     * Range Addition    
     * Course Schedule    
     * Number of flights in sky    
+18. **Use String as a pattern**   
+    * Group Shifted Strings   
