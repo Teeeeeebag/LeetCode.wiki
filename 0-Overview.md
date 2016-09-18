@@ -55,3 +55,6 @@
 15. **BFS**
     * Walls and Gates    
       This problem is nice. It has multiple initial values which is the box that with value 0. Then start from all the boxes that has value 0 (gates) then do BFS. Multiple point BFS.   
+16. **Binary search tree**   
+    Use a count in each node. You can walk the tree and count the number of elements smaller or greater than the current value. The nice about this technique is that you can preserve the order of the elements you insert into the BST.    
+    * Count of smaller number    
