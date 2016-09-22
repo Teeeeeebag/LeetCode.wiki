@@ -22,7 +22,9 @@
      ```
      a+c*c+d*e --> (a) + (c*c+d*e) or (a+c) * (c+d*e)...
      ```       
-     Basically divide the input into two by an operator and then fed the substrings to the same function 
+     Basically divide the input into two by an operator and then fed the substrings to the same function   
+    * **Burst Balloons**   
+      This is pretty special divide and conquer  
 6. **Memorized Dynamic Programming**   
    Basically take advantage of the results computed before. (what kind of DP is not suitable for memorized DP)   
    * Guess Number Higher or Lower II    
@@ -64,9 +66,7 @@
     * The skyline problem    
     * Range Addition    
     * Course Schedule    
-    * Number of flights in sky    
-    * **Burst Balloons**
-      This is pretty special divide and conquer     
+    * Number of flights in sky       
 18. **Use String as a pattern**   
     * Group Shifted Strings   
 19. **DFS**    
