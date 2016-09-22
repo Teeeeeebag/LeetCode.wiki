@@ -73,4 +73,5 @@
     DFS comes in different forms.   
     * Smallest Rectangle Enclosing Black Pixels    
       This DFS is pretty interesting. You don't have to find all possible routes. you just need to cover every back pixel. So you don't have to set visited[x][y] to false when you exit the DFS method.    
-    * 
+    * Expression add operator    
+      Memorized the previous operator and deal with ```*``` carefully    
