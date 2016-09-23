@@ -77,3 +77,5 @@
       This DFS is pretty interesting. You don't have to find all possible routes. you just need to cover every back pixel. So you don't have to set visited[x][y] to false when you exit the DFS method.    
     * Expression add operator    
       Memorized the previous operator and deal with ```*``` carefully. The first number also need to generated before doing dfs      
+20. **Sum array plus HashMap or TreeMap**   
+    *Maximum Size Subarray Sum Equals k   
