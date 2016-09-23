@@ -30,7 +30,8 @@
    * Guess Number Higher or Lower II    
    * IntegerBreak
 7. **Combination sum like algorithm**    
-   * Subset
+   * Subset   
+   * Coin Change    
 8. **Memorized DFS**    
    Think about the time complexity of memorized DFS.     
    * Longest increasing path in a matrix     
