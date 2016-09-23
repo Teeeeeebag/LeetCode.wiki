@@ -1,0 +1,1 @@
+1. your method will be called repeatedly many times with different parameters. How would you optimize it?     
