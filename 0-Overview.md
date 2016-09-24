@@ -80,3 +80,8 @@
       Memorized the previous operator and deal with ```*``` carefully. The first number also need to generated before doing dfs      
 20. **Sum array plus HashMap or TreeMap**   
     *Maximum Size Subarray Sum Equals k   
+21. **Maximun subarray problem**   
+    For this kind problem, you need to set current sum to 0 if sum is less than 0.     
+    *Gas station   
+    When the gas in tank is less than 0, it means the starting point is not correct and any station in between the starting point and current station is not the right choice. Choose the next one.    
+    *Maximum subarray    
