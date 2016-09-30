@@ -66,6 +66,8 @@
     * Count of smaller number    
     * **Largest BST Subtree**    
       For BST problem, if you want to check if it's a BST or not, you have to get max and min of all the descendantes. You can not just look at it's left and right children and decide.   
+    * **Queue Reconstruction by Height**     
+      Borrow the idea from count of smaller number. I feel if you see something like how many people before you or after you. You probably always can sort the array first and then insert them into the tree in a proper order to solve the problem.     
 17. **Divide Triple into Pairs**   
     The idea is divide triple into two paris and put all the pairs in one container. Sort all the pairs properly and iterate through the container in order and provide you the info you want.    
     * The skyline problem    
