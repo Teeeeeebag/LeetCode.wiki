@@ -56,7 +56,7 @@
     * Merge k sorted list    
     * Find Median from Data Stream   
 14. **Binary Search**   
-    Binary search comes in different ways. The following examples should give you an good idea about the binary search problem patterns.    
+    Binary search comes in different ways. The following examples should give you a good idea about the binary search problem patterns.    
     * Find peak element   
 15. **BFS**
     * Walls and Gates    
