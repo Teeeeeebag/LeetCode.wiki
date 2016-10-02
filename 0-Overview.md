@@ -94,6 +94,7 @@
       Dynamic Programming backward     
     * Scramble String    
       Higher dimensional Dynamic Programming     
+    
     Given a certain number of elements, materialize something that meets some requirements. The following examples explain this idea (pattern) perfectly.        
     * k sum    
     * Backpack II      
