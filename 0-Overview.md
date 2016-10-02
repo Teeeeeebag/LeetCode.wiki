@@ -89,3 +89,9 @@
     * Gas station   
     When the gas in tank is less than 0, it means the starting point is not correct and any station in between the starting point and current station is not the right choice. Choose the next one.    
     * Maximum subarray    
+22. **Dynamic Programming**   
+    * Coins in a Line II   
+      Dynamic Programming backward     
+    * Scramble String    
+      Higher dimensional Dynamic Programming     
+    * 
