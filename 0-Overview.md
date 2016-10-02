@@ -95,7 +95,7 @@
     * Scramble String    
       Higher dimensional Dynamic Programming     
     
-    Given a certain number of elements, materialize something that meets some requirements. The following examples explain this idea (pattern) perfectly.        
+    Given a certain number of elements, materialize something that meets some requirements. The following examples explain this idea (pattern) perfectly. The tradeoff would be whether or not choose the i-th element.          
     * k sum    
     * Backpack II      
     
